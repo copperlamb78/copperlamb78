@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14b8a6,100:38bdf8&height=200&section=header&text=Antonio%20Gabriel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20%C2%B7%20Automa%C3%A7%C3%B5es%20%C2%B7%20Criador%20do%20VitriMini&descAlignY=55&descSize=17" alt="Antonio Gabriel — Backend · Automações · Criador do VitriMini" />
 
-Desenvolvedor full-stack com foco em backend. Construo as automações fiscais que rodam em produção na **Contas Contabilidade** e produtos próprios — o mais novo é o **[VitriMini](https://vitrimini.com.br)**. 
+Desenvolvedor full-stack com foco em backend. Construo as automações fiscais que rodam em produção na **Contas Contabilidade** e produtos próprios — o mais novo é o **[VitriMini](https://vitrimini.com.br)**.
 
 [![VitriMini](https://img.shields.io/badge/VitriMini-vitrimini.com.br-e11d48?style=for-the-badge)](https://vitrimini.com.br)
 [![Portfólio](https://img.shields.io/badge/Portfólio-antoniogabriel.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white)](https://antoniogabriel.vercel.app)
