@@ -1,12 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14b8a6,100:38bdf8&height=200&section=header&text=Antonio%20Gabriel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20%C2%B7%20Automa%C3%A7%C3%B5es%20%C2%B7%20Criador%20do%20VitriMini&descAlignY=55&descSize=17" alt="Antonio Gabriel — Backend · Automações · Criador do VitriMini" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14b8a6,100:38bdf8&height=200&section=header&text=Antonio%20Gabriel&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20%C2%B7%20Automation%20%28RPA%29%20%C2%B7%20Creator%20of%20VitriMini&descAlignY=55&descSize=17" alt="Antonio Gabriel — Backend · Automation (RPA) · Creator of VitriMini" />
 
-Desenvolvedor full-stack com foco em backend. Construo as automações fiscais que rodam em produção na **Contas Contabilidade** e produtos próprios — o mais novo é o **[VitriMini](https://vitrimini.com.br)**. 
+<p><sub><b>🇺🇸 English</b> · <a href="./README.pt-BR.md">🇧🇷 Ler em Português</a></sub></p>
+
+Full-stack developer focused on backend engineering. I build the production tax & accounting automation platform at **Contas Contabilidade** and ship my own products — the latest is **[VitriMini](https://vitrimini.com.br)**.
 
 [![VitriMini](https://img.shields.io/badge/VitriMini-vitrimini.com.br-e11d48?style=for-the-badge)](https://vitrimini.com.br)
-[![Portfólio](https://img.shields.io/badge/Portfólio-antoniogabriel.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white)](https://antoniogabriel.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-antoniogabriel.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white)](https://antoniogabriel.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio%20Gabriel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/antoniofalcaonascimento)
-[![E-mail](https://img.shields.io/badge/E--mail-Contato-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nascimentogabriel.2004@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nascimentogabriel.2004@gmail.com)
 
 </div>
 
@@ -20,78 +22,66 @@ Desenvolvedor full-stack com foco em backend. Construo as automações fiscais q
     </picture>
   </a>
 
-![Em produção](https://img.shields.io/badge/status-em%20produção-16a34a?style=flat-square)
+![In production](https://img.shields.io/badge/status-in%20production-16a34a?style=flat-square)
 
-**Vitrine digital e link na bio para quem vende por encomenda.**<br/>
-O cliente escolhe data e turno, paga o sinal no Pix e o pedido chega pronto no WhatsApp — sem comissão sobre a venda.
+**Digital storefront and link-in-bio for made-to-order sellers.**<br/>
+Customers pick a date and shift, pay the deposit via Pix, and the order arrives ready on WhatsApp — with zero commission per sale.
 
-<a href="https://vitrimini.com.br"><img src="./assets/vitrimini-capa.png" alt="VitriMini — vitrine digital e link na bio em minutos" width="85%" /></a>
+<a href="https://vitrimini.com.br"><img src="./assets/vitrimini-capa.png" alt="VitriMini — digital storefront and link-in-bio in minutes" width="85%" /></a>
 
 </div>
 
-- **Para quem vende:** catálogo montado em minutos, agenda por data e turno e painel de pedidos ao vivo.
-- **Para quem compra:** carrinho somado na hora, sinal pelo Mercado Pago ou pela chave Pix e resumo pronto no WhatsApp.
+- **For sellers:** catalog set up in minutes, date/shift scheduling, and a live order dashboard.
+- **For buyers:** instant cart totals, deposit via Mercado Pago or Pix key, and a ready-to-send WhatsApp order summary.
 - **Stack:** React 19, Vite, Tailwind v4 · Node.js, Express, Prisma, PostgreSQL · Mercado Pago.
 
-<!-- VÍDEOS: no editor do GitHub, arraste cliente-demo.mp4 e painel-demo.mp4 no lugar das duas linhas
-     COLE_AQUI e apague as linhas de comentário (esta e a que fecha o bloco).
-<details>
-<summary><b>▶️ Ver o VitriMini funcionando</b> — a vitrine do cliente e o painel de pedidos</summary>
-
-COLE_AQUI_O_VIDEO_DA_VITRINE
-
-COLE_AQUI_O_VIDEO_DO_PAINEL
-
-</details>
--->
-
-<p align="center"><a href="https://vitrimini.com.br"><b>Acessar o VitriMini</b></a> · <a href="https://github.com/copperlamb78/vitrimini">Ver o código</a></p>
+<p align="center"><a href="https://vitrimini.com.br"><b>Visit VitriMini</b></a> · <a href="https://github.com/copperlamb78/vitrimini">View source</a></p>
 
 ---
 
-## 🏭 Automação fiscal em produção
+## 🏭 Production Tax Automation Platform (RPA)
 
-Na **Contas Contabilidade**, construo e mantenho a plataforma em **NestJS** que orquestra **mais de 20 automações** do fiscal e contábil — SPED, PGDAS, DCTFWeb, NF-e e NFS-e, certidões e caixa postal eletrônica. Cada empresa vira uma mensagem no **RabbitMQ**, e um painel próprio mostra o que rodou, o que falhou e por quê.
+At **Contas Contabilidade**, I build and maintain the **NestJS** platform that orchestrates **20+ tax and accounting automations** — SPED, PGDAS, DCTFWeb, NF-e/NFS-e, compliance certificates, and electronic mailboxes. Each company becomes a message in **RabbitMQ**, and an internal operations dashboard shows what ran, what failed, and why.
 
 <div align="center">
 
-| ⚙️ Automações | 🔁 Ciclos | 🏢 Empresas processadas | ✅ Sucesso por empresa |
+| ⚙️ Automations | 🔁 Cycles | 🏢 Companies processed | ✅ Success per company |
 | :---: | :---: | :---: | :---: |
-| **20+** | **141**, todos concluídos | **+70 mil** | **97%** |
+| **20+** | **141**, all completed | **70,000+** | **97%** |
 
-<sub>Painel de produção, 27/06 a 27/11/2026. Pendência de cadastro (certificado ausente, cadastro incompleto) fica fora da taxa: não é falha do código.</sub>
+<sub>Production dashboard, Jun 27 – Nov 27, 2026. Client-side registration issues (missing certificate, incomplete data) are excluded from the rate since they are not code failures.</sub>
 
 </div>
 
-**Caso em destaque — caixa postal eletrônica (DTE).** Varredura semanal de ~620 empresas, em produção desde março de 2026:
+**Featured case — electronic mailbox monitoring (DTE).** Weekly sweep across ~620 companies, running in production since March 2026:
 
 <div align="center">
 
-| | Antes | Hoje |
+| | Before | Today |
 | :--- | :---: | :---: |
-| ⏱️ Tempo por rodada | 50 a 80 h | **~4h30** |
-| 🏢 Tempo por empresa | ~6 min | **~26 s** |
-| 💰 Custo de IA por rodada | — | **R$ 0,35** |
+| ⏱️ Time per batch | 50 to 80 h | **~4h30** |
+| 🏢 Time per company | ~6 min | **~26 s** |
+| 💰 AI cost per batch | — | **~R$ 0.35** |
 
 </div>
 
-> Cerca de 60 horas devolvidas ao time por semana, por 35 centavos de IA. A virada foi trocar o OCR do CAPTCHA por visão computacional, o que deixou a rodada inteira desassistida.
+> Roughly 60 hours returned to the team every week, for ~R$ 0.35 in AI cost. The turning point was replacing brittle OCR for CAPTCHAs with computer vision, making the entire run unattended.
 
-- 📨 **Orientada a eventos:** uma mensagem por empresa e callback em vez de *polling* — uma empresa que falha não derruba as outras.
-- 🔭 **Nada falha em silêncio:** painel com status, histórico, custos e alerta de agendamento perdido. É de lá que saem os números acima.
-- 🧠 **IA onde resolve:** Gemini para CAPTCHA e leitura de documentos, como peça do sistema e não como enfeite.
+- 📨 **Event-driven:** one message per company and callbacks instead of *polling* — one failing company never brings down the others.
+- 🔭 **Nothing fails silently:** dashboard with live status, history, costs, and missed-schedule alerts. That is where the numbers above come from.
+- 🧠 **AI where it matters:** Gemini for CAPTCHA solving and document reading, built as a reliable system component rather than hype.
 
 ---
 
-## 📌 Outros projetos
+## 📌 Other projects
 
-| Projeto | O que é | Stack |
+| Project | What it is | Stack |
 | :--- | :--- | :--- |
-| 📅 **[SinalizeGO](https://github.com/copperlamb78/api-sinalizego)**<br/><sub>🚧 em desenvolvimento</sub> | Agendamento com sinal via Pix: o valor fica em custódia e é liquidado com split ao fim do atendimento. | NestJS, Prisma, PostgreSQL, Asaas |
-| 🎙️ **[Assistente de Reuniões IA](https://github.com/copperlamb78/backend_conversor)** | Transcreve o áudio da reunião e devolve um resumo estruturado. Backend HTTP + app desktop. | Express, Whisper, Gemini, Electron |
-| 🏋️ **[AriseFit](https://github.com/copperlamb78/AriseFit)** | App de treino calistênico gamificado: missão diária, níveis, ranks e sequência. | React Native, Expo, TypeScript, Zustand |
+| 📅 **[SinalizeGO](https://github.com/copperlamb78/api-sinalizego)**<br/><sub>🚧 in development</sub> | Appointment booking with Pix deposits held in escrow and settled via automated split payouts on completion. | NestJS, Prisma, PostgreSQL, Asaas |
+| 🎙️ **[AI Meeting Assistant](https://github.com/copperlamb78/backend_conversor)** | Transcribes meeting audio and returns a structured summary. HTTP backend + desktop app. | Express, Whisper, Gemini, Electron |
+| 🏋️ **[AriseFit](https://github.com/copperlamb78/AriseFit)** | Gamified calisthenics workout app: daily missions, levels, ranks, and streak tracking. | React Native, Expo, TypeScript, Zustand |
 
-<sub>🔒 As automações da empresa vivem em repositórios privados.</sub>
+<sub>🔒 Company automations live in private repositories.</sub>
 
 ---
 
@@ -112,7 +102,7 @@ Na **Contas Contabilidade**, construo e mantenho a plataforma em **NestJS** que 
 </div>
 
 <details>
-<summary><b>🧰 Ver tudo que já usei em projeto real</b></summary>
+<summary><b>🧰 Everything I've used in real projects</b></summary>
 
 <div align="center">
 
@@ -140,7 +130,7 @@ Na **Contas Contabilidade**, construo e mantenho a plataforma em **NestJS** que 
 ![JWT](https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-111827?style=for-the-badge&logo=pm2&logoColor=2B037A)
 
-### 🗄️ Banco de Dados
+### 🗄️ Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Supabase](https://img.shields.io/badge/Supabase-111827?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
@@ -148,19 +138,19 @@ Na **Contas Contabilidade**, construo e mantenho a plataforma em **NestJS** que 
 ![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=003B57)
 ![DuckDB](https://img.shields.io/badge/DuckDB-111827?style=for-the-badge&logo=duckdb&logoColor=FFF000)
 
-### 📨 Mensageria, Infra & Observabilidade
+### 📨 Messaging, Infra & Observability
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-111827?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
 ![Sentry](https://img.shields.io/badge/Sentry-111827?style=for-the-badge&logo=sentry&logoColor=362D59)
 ![Firebase](https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 ![Vercel](https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white)
 
-### 🧠 IA Aplicada
+### 🧠 Applied AI
 ![Google Gemini](https://img.shields.io/badge/Gemini-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![Whisper](https://img.shields.io/badge/Whisper-111827?style=for-the-badge&logo=openai&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
 ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-111827?style=for-the-badge)
 
-### 🤖 Automação, Scraping & Ferramentas
+### 🤖 Automation (RPA), Scraping & Tools
 ![Selenium](https://img.shields.io/badge/Selenium-111827?style=for-the-badge&logo=selenium&logoColor=43B02A)
 ![Playwright](https://img.shields.io/badge/Playwright-111827?style=for-the-badge&logo=playwright&logoColor=2EAD33)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-111827?style=for-the-badge&logo=puppeteer&logoColor=40B5A4)
@@ -174,22 +164,22 @@ Na **Contas Contabilidade**, construo e mantenho a plataforma em **NestJS** que 
 
 ---
 
-## 📊 No GitHub
+## 📊 On GitHub
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="Métricas do GitHub" width="100%" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </div>
 
 ---
 
 <div align="center">
 
-Aberto a oportunidades e freelas de **backend, automação e SaaS** — me chama no [LinkedIn](https://br.linkedin.com/in/antoniofalcaonascimento) ou por [e-mail](mailto:nascimentogabriel.2004@gmail.com).
+Open to remote opportunities and freelance work in **backend, full-stack, automation (RPA), and SaaS** — reach out on [LinkedIn](https://br.linkedin.com/in/antoniofalcaonascimento) or via [email](mailto:nascimentogabriel.2004@gmail.com).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/copperlamb78/copperlamb78/output/github-contribution-grid-snake-dark.svg?v=3" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/copperlamb78/copperlamb78/output/github-contribution-grid-snake.svg?v=3" />
-  <img src="https://raw.githubusercontent.com/copperlamb78/copperlamb78/output/github-contribution-grid-snake-dark.svg?v=3" alt="Cobrinha comendo o gráfico de contribuições" />
+  <img src="https://raw.githubusercontent.com/copperlamb78/copperlamb78/output/github-contribution-grid-snake-dark.svg?v=3" alt="Snake eating contribution graph" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:14b8a6,100:0f172a&height=120&section=footer" alt="" />
